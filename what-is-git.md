@@ -40,4 +40,15 @@ Quoting again Linus:
 
 ## Service providers
 
-Test
+Git is a distributed version control, therefore can be used as a server out of the box. It is free software distributed under
+the terms of the GNU General Public License version 2. This means that you can setup your own Git server. There are several
+self hosted Git servers:
+
+- [Gogs](http://gogs.io/)
+- [GitLab](http://gitlab.com/)
+- [Gitorious](http://gitorious.org/)
+
+Nevertheless there are at least two service providers with free tier (as well as paid):
+
+- [Github](http://www.github.com)
+- [Bitbucket](http://www.bitbucket.com)
