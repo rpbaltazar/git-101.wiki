@@ -151,9 +151,20 @@ After resolving the conflict, you should [add the file](#add-files) and [commit]
 
 ## Create a tag
 
+Sometimes, in your project, you need to mark a point in time because something special happened regarding that code base.
+For example, you have your code ready for production and you close a development cycle. When this happens it is common to
+create a tag. It is also common, if you are developing iteratively that this tag refers to a version or a date. This way you
+can easily refer to it just by saying 'v0.1' or 'release-2015-09-05'.
+
+To create a tag, you have two options, one with a annotation and one without.
+
+To create a tag with annotation you use the following:
+
 ```bash
 ~/code/your-project-folder$ git tag -a <your-tag-name> -m "Meaningful message"
 ```
+
+To create a tag without any annotation:
 
 ```bash
 ~/code/your-project-folder$ git tag <your-tag-name>
