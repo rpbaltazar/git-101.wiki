@@ -103,9 +103,13 @@ them to the remote repository.
 
 ## Push changes
 
+Once your changes are all ready to send to the server, you can execute the following:
+
 ```bash
 ~/code/your-project-folder$ git push
 ```
+
+This will send your version to the repository server.
 
 ## New branch
 
