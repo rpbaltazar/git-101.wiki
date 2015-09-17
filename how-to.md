@@ -107,10 +107,6 @@ them to the remote repository.
 ~/code/your-project-folder$ git push
 ```
 
-```bash
-~/code/your-project-folder$ git push --force
-```
-
 ## New branch
 
 ```bash
@@ -125,9 +121,29 @@ them to the remote repository.
 
 ## Conflict resolution
 
-```bash
-~/code/your-project-folder$ git merge <your-new-branch-name>
+Sometimes, when multiple developers edit the same code base, there are some conflicts regarding file changes.
+If this happens, git will prompt you to solve the conflict issue.
+
+A conflict is identified in the file, and a diff between the two versions is shown. This is represented as:
+
 ```
+  <<<<<<< HEAD
+    <link type="text/css" rel="stylesheet" media="all" href="style.css" />
+  =======
+    <!-- no style -->
+  >>>>>>> master
+```
+
+So you can see, that your current version has a link tag while the master branch has a comment saying no style.
+
+To solve this conflict, you'd choose which version you want to keep (either HEAD or master) and delete the rest.
+Here is how it should look after you resolve the conflict, assuming you want to keep the style tag.
+
+```
+    <link type="text/css" rel="stylesheet" media="all" href="style.css" />
+```
+
+After resolving the conflict, you should [add the file](#add-files) and [commit](#commit-changes) the conflict resolution.
 
 ## Create a tag
 
